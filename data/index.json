@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-09T23:59:22.272496Z",
-  "total_articles": 9910,
+  "last_updated": "2026-12-11T02:28:21.093339Z",
+  "total_articles": 9944,
   "recent_window": {
     "file": "articles.json",
     "days": 60,
-    "articles": 2164
+    "articles": 2134
   },
   "months": [
     {
       "month": "2026-12",
       "file": "articles_2026-12.json",
-      "articles": 302
+      "articles": 336
     },
     {
       "month": "2026-11",
